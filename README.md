@@ -1,6 +1,7 @@
-# Pokémon FireRed and LeafGreen
+# Pokemon-Fire-Red-TCG-Types
+A mod for Pokemon Fire Red that attempts to replicate the types and interactions of the TCG in the games
 
-This is a decompilation of English Pokémon FireRed and LeafGreen.
+This uses the decompilation of English Pokémon FireRed and LeafGreen from pret.
 
 It builds the following ROM images:
 
